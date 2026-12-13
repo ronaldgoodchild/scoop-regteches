@@ -4,7 +4,7 @@ Scoop bucket for the free REGTeches Windows tools.
 
 ```powershell
 scoop bucket add regteches https://github.com/ronaldgoodchild/scoop-regteches
-scoop install tech-sentinel-monitor   # or noc-dashboard, drivemapper-pro, rc
+scoop install noc-dashboard   # or drivemapper-pro, rc
 ```
 
 `rc` is REGTeches RC (Remote Connection Manager); its servers and logins are kept in `scoop\persistc`, so `scoop update rc` never touches them.
